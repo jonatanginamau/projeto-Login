@@ -39,6 +39,8 @@ section#login > div#imagem{
     background: rgb(230, 70, 97) url(../img/pexels-arpit-brandings-1363149455-26109746.jpg);
     background-size: cover;
     height: 200px;
+    transition: width 1s, height 1s;
+    transition-timing-function: ease ;
 }
 #formulario{
     display: block;
