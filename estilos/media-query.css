@@ -39,7 +39,7 @@
 
     section#login{
         width: 950px;
-        height: 320px;
+        height: 340px;
     }
 
     section#login > div#imagem{
@@ -53,6 +53,7 @@
     }
     div#formulario > p {
     font-size: 1.5em;
+    margin: 10px 0px;
 }
 
   }  
