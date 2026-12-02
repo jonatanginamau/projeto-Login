@@ -1,7 +1,7 @@
 @charset "UTF-8";
 
 /* Para Tablets */
-@media screen and (min-width: 768px) and (max-width: 992px) {
+@media screen and (min-width: 600px) and (max-width: 992px) {
     
      body{
         background-image: linear-gradient(to top, rgb(105, 28, 88), pink);
@@ -9,6 +9,7 @@
 
     section#login{
         width: 80vw;
+        height: 320px;
     }
 
     section#login > div#imagem{/*Para a img ir para a left*/
@@ -38,7 +39,7 @@
 
     section#login{
         width: 950px;
-        height: 450px;
+        height: 320px;
     }
 
     section#login > div#imagem{
